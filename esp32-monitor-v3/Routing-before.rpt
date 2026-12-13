@@ -1,0 +1,43 @@
+Board original.kicad_pcb  | trace lengths in mm, excluding barrel thickness
+Total 1587.242, In2 203.388, vias 260
+LCD_SCK       25.892 mm  3 vias
+LCD_D0        22.528 mm  3 vias
+LCD_D1        35.796 mm  3 vias
+LCD_D2        32.718 mm  2 vias
+LCD_D3        34.236 mm  3 vias
+LCD_CS        26.503 mm  4 vias
+LCD_RST       29.161 mm  2 vias
+LCD_TE        37.271 mm  4 vias
+I2C_SDA       83.526 mm  9 vias
+I2C_SCL       81.921 mm 12 vias
+MIC_SCK       30.748 mm  2 vias
+MIC_SD        23.626 mm  4 vias
+MIC_WS        21.181 mm  2 vias
+SPK_BCLK      19.170 mm  2 vias
+SPK_DIN       30.716 mm  2 vias
+SPK_SD        31.305 mm  2 vias
+RGB_GPIO42    45.628 mm  2 vias
+TOF_XSHUT     38.945 mm  5 vias
+ILIM           9.108 mm  0 vias
+ISET           7.515 mm  2 vias
+BAT           37.482 mm  2 vias
+VBUS          22.998 mm  4 vias
+QSPI clock and data 151.170 mm, 14 vias
+U1.2 to C2.1 pad centres 4.161 mm
+U1.2 to C1.1 pad centres 2.435 mm
+J1.10 to C23.1 pad centres 6.770 mm
+In1.Cu /GND polygons 1
+In2.Cu /VSYS polygons 1
+In2.Cu /GND polygons 1
+In2.Cu /SYS_3V3 polygons 4
+Reference check, centre line samples over GND / all samples outside local antipads
+LCD_SCK 952 / 1163
+LCD_D0 747 / 851
+LCD_D1 526 / 1544
+LCD_D2 86 / 665
+LCD_D3 208 / 1580
+USB_D+ 1731 / 1731
+USB_D- 1770 / 1770
+J2 A6/A7 D+ 17.34877, D- 16.43951, skew 0.90927 mm
+J2 B6/B7 D+ 14.92824, D- 15.19098, skew 0.26274 mm
+J5 3/4 D+ 22.73417, D- 22.35509, skew 0.37908 mm
