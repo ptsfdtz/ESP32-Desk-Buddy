@@ -1580,6 +1580,11 @@
 			(uuid "29669108-d7b0-4204-9678-f845372b2c84")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Monitor.3dshapes/OK-F302-31115.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -3845,7 +3850,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Sensor_Humidity.3dshapes/Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad.step"
+		(model "${KIPRJMOD}/Monitor.3dshapes/SHT40-AD1B-R2.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6906,6 +6911,11 @@
 			(uuid "d18cfb39-625b-4c45-92e2-1304cfe5a9c9")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Monitor.3dshapes/VEML6030.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")
@@ -8964,7 +8974,7 @@
 			(uuid "a0c47e9b-2a71-42b3-a274-6e110339c566")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/OptoDevice.3dshapes/ST_VL53L0X.step"
+		(model "${KIPRJMOD}/Monitor.3dshapes/VL53L0X.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9701,6 +9711,11 @@
 			(uuid "2d2d46f0-fb92-45f2-922f-a8ddbf3a4843")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Monitor.3dshapes/TPS63021DSJT.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm"
 		(layer "B.Cu")
@@ -10290,7 +10305,7 @@
 			(uuid "b340c437-f34c-46ae-a41c-d7a04bb3690b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm.step"
+		(model "${KIPRJMOD}/Monitor.3dshapes/MAX98357AETE.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11878,6 +11893,11 @@
 			(uuid "8e7f8497-6d1c-4ebf-aeff-c1260c5440a9")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Monitor.3dshapes/BQ24074RGTR.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "B.Cu")
@@ -13901,6 +13921,11 @@
 			(uuid "ffcc922a-95cc-42fc-a3e0-72ed158e2bac")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Monitor.3dshapes/PR5L2820-NP-C-F.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "Monitor:SW_SPST_B3U-3000P_Edge"
 		(layer "B.Cu")
@@ -18040,7 +18065,7 @@
 			(uuid "01d21be4-f7d5-429e-a922-6157925834be")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_WS2812B-2020_PLCC4_2.0x2.0mm.step"
+		(model "${KIPRJMOD}/Monitor.3dshapes/WS2812B-2020-V6.step"
 			(offset
 				(xyz 0 0 0)
 			)

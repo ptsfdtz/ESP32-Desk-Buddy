@@ -3,5 +3,5 @@ Board 44 x 45 mm, 4 layers, FR4 1.6 mm, net area 1912.18 mm^2
 Min trace 0.160 mm, min via hole gap 0.27000 mm
 233 tented 0.45/0.30 mm vias, 244 total drill/slot features, 127603/m^2
 USB, charge, RTC, assembly and 11-file archive checks passed
-9b8f3a4544b6331386b7949daf2dcb3243c9c510fc22fb996fc7c2f91cf09051 esp32-monitor-v2-free.kicad_pcb
+3a9e734c53935a9bc49dbd5145f4d08b3275005a65d65f5a8dcee6ee5d9c5392 esp32-monitor-v2-free.kicad_pcb
 89dbfc1c4f8076fba79e12bbd3a67c92be7749727a8570613e80ce89b33d2261 esp32-monitor-v2-free-gerber.zip

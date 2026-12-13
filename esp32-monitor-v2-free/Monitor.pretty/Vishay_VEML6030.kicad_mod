@@ -10,4 +10,9 @@
 (pad "4" smd rect (at -0.875 -0.65)(size .55 .30)(layers "F.Cu" "F.Paste" "F.Mask"))
 (pad "5" smd rect (at -0.875 0)(size .55 .30)(layers "F.Cu" "F.Paste" "F.Mask"))
 (pad "6" smd rect (at -0.875 0.65)(size .55 .30)(layers "F.Cu" "F.Paste" "F.Mask"))
+	(model "${KIPRJMOD}/Monitor.3dshapes/VEML6030.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
