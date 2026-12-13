@@ -1,10 +1,14 @@
 {
-  "source_pcb_sha256": "4cce1481e90e25e00f223e49b4b38682cec87060c2d8dc6070987c3148f63329",
+  "source_pcb_sha256": "9b8f3a4544b6331386b7949daf2dcb3243c9c510fc22fb996fc7c2f91cf09051",
   "board_stream_matches_between_project_formats": true,
-  "components_matching_reference_footprint_side_and_xy": 85,
-  "physical_pad_net_bindings_matching_reference_pin_and_net": 384,
-  "tracks_matching_endpoints_width_layer_and_net": 996,
-  "vias_matching_position_hole_copper_diameter_and_net": 169,
+  "pcb_stream_sha256": "3724cc914bfd607ffcab1d568d76f0cb16adcf9b30426a33361171b99b074e59",
+  "epro2_sha256": "e72190e97f2a355da49bf77a4a08c5da5f6a7cb6e043ea1d7614eabc579e175a",
+  "eprj3_sha256": "cef4fe395363aca555243ee619662142bfd4aaedf3999c52d295361cfa728680",
+  "components_matching_reference_footprint_side_and_xy": 90,
+  "components_matching_rotation": 90,
+  "physical_pad_net_bindings_matching_reference_pin_and_net": 387,
+  "tracks_matching_endpoints_width_layer_and_net": 966,
+  "vias_matching_position_hole_copper_diameter_and_net": 233,
   "stackup_thickness_mm": {
     "F.SilkS": 0.0,
     "F.Paste": 0.0,
@@ -21,5 +25,8 @@
     "B.SilkS": 0.0
   },
   "stackup_nominal_total_mm": 1.6062,
-  "components_matching_rotation": 85
+  "closed_eda_outline_contours": 2,
+  "kicad_edge_endpoints_present_in_eda": 20,
+  "scope": "KiCad PCB records against the identical PCB payload in both JLCEDA formats. Coordinates rounded to 1 nm. Contour endpoint and closure checks only. Not a Gerber, pad-shape or pour geometry comparison.",
+  "status": "PASS"
 }
