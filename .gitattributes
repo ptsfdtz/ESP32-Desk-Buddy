@@ -1,0 +1,7 @@
+# Preserve KiCad source and generated output hashes on every platform.
+* -text
+*.zip binary
+*.pdf binary
+*.epro2 binary
+*.FCStd binary
+*.png binary

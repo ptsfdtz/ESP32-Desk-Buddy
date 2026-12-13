@@ -1,0 +1,9 @@
+.history/
+*.kicad_prl
+*.lck
+*-backups/
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
