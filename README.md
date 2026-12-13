@@ -11,7 +11,7 @@
 | [![V3 正面 3D 渲染，屏幕排线焊盘与时钟电路](docs/images/v3-top-3d.png)](docs/images/v3-top-3d.png) | [![V3 背面 3D 渲染，ESP32-S3、USB-C 与侧键](docs/images/v3-bottom-3d.png)](docs/images/v3-bottom-3d.png) |
 | [![正面 PCB，红色为 F.Cu 走线](docs/images/v3-top-pcb.png)](docs/images/v3-top-pcb.png) | [![背面 PCB，蓝色为 B.Cu 走线](docs/images/v3-bottom-pcb.png)](docs/images/v3-bottom-pcb.png) |
 
-点击图片查看大图。上排为 KiCad 3D 渲染。屏幕排线座 J1、磁吸座 J5 等 8 个位号没有独立的 3D 模型，装配位置见[定位图](esp32-monitor-v2-free/Assembly.svg)。
+点击图片查看大图。上排为 KiCad 3D 渲染。正面可见 31 针屏幕排线座，背面左侧为 USB-C，下方为四触点磁吸座。排线座、磁吸座等 9 个器件使用[按封装尺寸绘制的 STEP 模型](esp32-monitor-v2-free/Monitor.3dshapes/README.md)。扬声器和温度探头直接焊线，位置见[装配定位图](esp32-monitor-v2-free/Assembly.svg)。
 
 下排为外层布线图，金色表示阻焊开窗，白色表示丝印。为便于辨认走线，图中隐藏了铺铜。背面按翻板后的视角显示，USB-C 在左侧。
 
