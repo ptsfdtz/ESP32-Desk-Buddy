@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_sch")
+		(source "esp32-monitor-dock\\esp32-monitor-dock.kicad_sch")
 		(date "2026-11-30T17:18:50")
 		(tool "Eeschema 10.0.8")
 		(sheet

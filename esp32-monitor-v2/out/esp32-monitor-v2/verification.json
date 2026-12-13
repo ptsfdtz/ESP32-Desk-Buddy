@@ -1,8 +1,8 @@
 {
-  "board": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\esp32-monitor-v2.kicad_pcb",
+  "board": "esp32-monitor-v2\\esp32-monitor-v2.kicad_pcb",
   "source_sha256": "abd10fff353e79dce120a49268900737ad1adcf9089c5a9bcb3e39556bbd5ba4",
-  "project": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\out\\esp32-monitor-v2\\build\\esp32-monitor-v2_eprj3\\esp32-monitor-v2.eprj3",
-  "archive": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\out\\esp32-monitor-v2\\esp32-monitor-v2.epro2",
+  "project": "esp32-monitor-v2\\out\\esp32-monitor-v2\\build\\esp32-monitor-v2_eprj3\\esp32-monitor-v2.eprj3",
+  "archive": "esp32-monitor-v2\\out\\esp32-monitor-v2\\esp32-monitor-v2.epro2",
   "stats": {
     "physical_stack_layers": 13,
     "named_nets": {
