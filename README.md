@@ -4,6 +4,17 @@
 
 **当前主板是 [V3 走线整理版](esp32-monitor-v2-free/README.md)**。为兼容原有 KiCad 工程，目录和文件名保留了 `v2-free`。仓库仅包含硬件设计、机械结构、制造资料和检查工具。
 
+## V3 主板 3D 渲染与 PCB 布线
+
+| 正面 · 屏幕侧 | 背面 · 主控与接口侧 |
+| :---: | :---: |
+| [![V3 正面 3D 渲染，屏幕排线焊盘与时钟电路](docs/images/v3-top-3d.png)](docs/images/v3-top-3d.png) | [![V3 背面 3D 渲染，ESP32-S3、USB-C 与侧键](docs/images/v3-bottom-3d.png)](docs/images/v3-bottom-3d.png) |
+| [![正面 PCB，红色为 F.Cu 走线](docs/images/v3-top-pcb.png)](docs/images/v3-top-pcb.png) | [![背面 PCB，蓝色为 B.Cu 走线](docs/images/v3-bottom-pcb.png)](docs/images/v3-bottom-pcb.png) |
+
+点击图片查看大图。上排为 KiCad 3D 渲染。屏幕排线座 J1、磁吸座 J5 等 8 个位号没有独立的 3D 模型，装配位置见[定位图](esp32-monitor-v2-free/Assembly.svg)。
+
+下排为外层布线图，金色表示阻焊开窗，白色表示丝印。为便于辨认走线，图中隐藏了铺铜。背面按翻板后的视角显示，USB-C 在左侧。
+
 ## 从这里开始
 
 | 用途 | 文件 |
