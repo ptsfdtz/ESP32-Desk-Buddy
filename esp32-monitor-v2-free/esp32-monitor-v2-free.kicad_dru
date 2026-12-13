@@ -1,4 +1,7 @@
 (version 1)
-(rule "Inner layer drill wall to other copper"
+(rule "JLC inner layers hole wall to other copper"
  (layer inner)
- (constraint hole_clearance (min 0.20mm)))
+ (constraint hole_clearance (min 0.30mm)))
+(rule "JLC component hole separation"
+ (condition "A.Type == 'Pad' || B.Type == 'Pad'")
+ (constraint hole_to_hole (min 0.45mm)))
