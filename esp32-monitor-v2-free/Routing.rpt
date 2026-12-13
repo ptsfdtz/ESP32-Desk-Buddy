@@ -1,0 +1,43 @@
+Board esp32-monitor-v2-free.kicad_pcb  | trace lengths in mm, excluding barrel thickness
+Total 1552.178, In2 138.788, vias 233
+LCD_SCK       22.938 mm  1 vias
+LCD_D0        22.134 mm  1 vias
+LCD_D1        34.798 mm  1 vias
+LCD_D2        28.109 mm  1 vias
+LCD_D3        29.566 mm  1 vias
+LCD_CS        25.183 mm  2 vias
+LCD_RST       28.867 mm  3 vias
+LCD_TE        36.063 mm  1 vias
+I2C_SDA       92.316 mm 10 vias
+I2C_SCL       81.704 mm 12 vias
+MIC_SCK       29.878 mm  2 vias
+MIC_SD        22.146 mm  2 vias
+MIC_WS        22.792 mm  2 vias
+SPK_BCLK      19.017 mm  2 vias
+SPK_DIN       42.605 mm  2 vias
+SPK_SD        47.921 mm  2 vias
+RGB_GPIO42    53.521 mm  5 vias
+TOF_XSHUT     54.344 mm  5 vias
+ILIM           2.933 mm  0 vias
+ISET           6.131 mm  2 vias
+BAT           37.421 mm  2 vias
+VBUS          22.962 mm  4 vias
+QSPI clock and data 137.546 mm, 5 vias
+U1.2 to C2.1 pad centres 2.095 mm
+U1.2 to C1.1 pad centres 4.120 mm
+J1.10 to C23.1 pad centres 1.975 mm
+In1.Cu /GND polygons 1
+In2.Cu /VSYS polygons 1
+In2.Cu /GND polygons 1
+In2.Cu /SYS_3V3 polygons 1
+Reference check, centre line samples over GND / all samples outside local antipads
+LCD_SCK 1103 / 1103
+LCD_D0 1064 / 1064
+LCD_D1 1699 / 1699
+LCD_D2 1361 / 1361
+LCD_D3 1437 / 1437
+USB_D+ 1730 / 1730
+USB_D- 1787 / 1787
+J2 A6/A7 D+ 17.30801, D- 17.14109, skew 0.16691 mm
+J2 B6/B7 D+ 14.97019, D- 15.18144, skew 0.21125 mm
+J5 3/4 D+ 22.47066, D- 22.47074, skew 0.00009 mm

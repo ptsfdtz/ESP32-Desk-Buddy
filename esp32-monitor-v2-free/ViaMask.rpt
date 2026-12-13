@@ -1,0 +1,5 @@
+KiCad Gerber solder mask openings vs nominal plated via drill coordinates (mm)
+Input SHA256 89dbfc1c4f8076fba79e12bbd3a67c92be7749727a8570613e80ce89b33d2261
+esp32-monitor-v2-free-F_Mask.gts  233 vias  min drill edge to opening 0.09500 at 139.35, 109.85  annulus clearance 0.02000
+esp32-monitor-v2-free-B_Mask.gbs  233 vias  min drill edge to opening 0.09500 at 106.685, 128.645  annulus clearance 0.02000
+Nominal drawing only, no registration or process tolerance applied.

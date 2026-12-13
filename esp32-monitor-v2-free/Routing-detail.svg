@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1200" viewBox="0 0 1440 1200"><rect width="1440" height="1200" fill="#f2f5f6"/><g font-family="Microsoft YaHei, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="42" y="59" font-size="36" fill="#17334b" font-weight="700">ESP32-S3   /   走线局部对照</text>
+<text x="1050" y="56" font-size="21" fill="#17334b" font-weight="500">四层板     ·     44 × 45 mm     ·     V3</text>
+<text x="42" y="115" font-size="24" fill="#516573" font-weight="650">整理前     /     1,010 段走线     ·     236 个过孔</text>
+<svg x="42" y="140" width="663" height="263" viewBox="108.0 122.82322775263951 14 5.553544494720965" overflow="hidden"><rect x="99" y="99" width="50" height="50" fill="#122739"/>
+<rect x="120.835" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="119.565" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="118.295" y="125.65" width="0.8999999999999915" height="1.5" fill="#294458" rx=".06"/>
+<rect x="117.025" y="125.65" width="0.8999999999999915" height="1.5" fill="#294458" rx=".06"/>
+<rect x="115.755" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="114.485" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="113.215" y="125.65" width="0.8999999999999915" height="1.5" fill="#294458" rx=".06"/>
+<rect x="111.945" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="110.675" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="109.405" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="108.135" y="125.65" width="0.8999999999999915" height="1.5" fill="#294458" rx=".06"/>
+<path d="M113.95 125.25L121.5 117.7" stroke="#bcabff" stroke-width="0.16" opacity="1"/>
+<path d="M111.9 125.25L113.95 125.25" stroke="#bcabff" stroke-width="0.16" opacity="1"/>
+<path d="M115.95 123.95L120.75 119.15" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M115.72 127.63L122.7 120.65" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M114.55 127.63L115.72 127.63" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M115.5 125.15L121.0 119.65" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M119.24 124.95L123.04 121.15" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M115.94 125.96L121.75 120.15" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M112.395 127.6L114.035 125.96" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M114.035 125.96L115.94 125.96" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M116.3 126.3L121.9 120.7" stroke="#70a8de" stroke-width="0.16" opacity="1"/>
+<path d="M110.6 131.0L114.1 127.5" stroke="#70a8de" stroke-width="0.16" opacity="1"/>
+<path d="M115.2 126.3L116.3 126.3" stroke="#70a8de" stroke-width="0.16" opacity="1"/>
+<path d="M114.1 127.4L115.2 126.3" stroke="#70a8de" stroke-width="0.16" opacity="1"/>
+<path d="M114.1 127.5L114.1 127.4" stroke="#70a8de" stroke-width="0.16" opacity="1"/>
+<circle cx="114.35" cy="124.0" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="112.5" cy="128.4" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="108.4" cy="127.8" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="119.96" cy="124.885" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="109.5" cy="128.4" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="121.0" cy="123.9" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="117.85" cy="128.35" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="120.5" cy="124.4" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="122.0" cy="123.15" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="111.9" cy="125.25" r=".185" fill="#122739" stroke="#bcabff" stroke-width=".08"/>
+<circle cx="115.95" cy="123.95" r=".185" fill="#122739" stroke="#5de2cc" stroke-width=".08"/>
+<circle cx="114.55" cy="127.63" r=".185" fill="#122739" stroke="#5de2cc" stroke-width=".08"/>
+<circle cx="115.5" cy="125.15" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="119.24" cy="124.95" r=".185" fill="#122739" stroke="#5de2cc" stroke-width=".08"/>
+<circle cx="112.395" cy="127.6" r=".185" fill="#122739" stroke="#5de2cc" stroke-width=".08"/>
+<circle cx="110.55" cy="123.85" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="121.55" cy="125.4" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="109.55" cy="125.25" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="108.1" cy="125.25" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="109.5" cy="127.6" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+</svg>
+<text x="42" y="438" font-size="21" fill="#17334b" font-weight="500">屏幕扇出   /   时钟和数据线分行引出</text>
+<svg x="42" y="474" width="663" height="263" viewBox="117.5 115.2632730015083 8 3.1734539969834086" overflow="hidden"><rect x="99" y="99" width="50" height="50" fill="#122739"/>
+<rect x="116.75" y="117.31" width="0.9000000000000057" height="0.8999999999999915" fill="#294458" rx=".06"/>
+<rect x="116.75" y="115.91" width="0.9000000000000057" height="0.9000000000000057" fill="#294458" rx=".06"/>
+<rect x="116.75" y="114.51" width="0.9000000000000057" height="0.8999999999999915" fill="#294458" rx=".06"/>
+<rect x="122.3" y="114.54" width="1.5" height="0.8999999999999915" fill="#294458" rx=".06"/>
+<rect x="122.3" y="115.81" width="1.5" height="0.8999999999999915" fill="#294458" rx=".06"/>
+<rect x="122.3" y="117.08" width="1.5" height="0.9000000000000057" fill="#294458" rx=".06"/>
+<rect x="122.3" y="118.35" width="1.5" height="0.9000000000000057" fill="#294458" rx=".06"/>
+<rect x="113.85" y="114.41" width="3.9000000000000057" height="3.9000000000000057" fill="#294458" rx=".06"/>
+<path d="M121.9 117.05L122.7 116.25" stroke="#ffc06c" stroke-width="0.16" opacity="0.65"/>
+<path d="M121.5 116.25L122.1 116.25" stroke="#ffc06c" stroke-width="0.16" opacity="0.65"/>
+<path d="M121.5 116.25L121.45 116.3" stroke="#ffc06c" stroke-width="0.16" opacity="0.65"/>
+<path d="M122.7 116.25L123.05 116.25" stroke="#ffc06c" stroke-width="0.16" opacity="0.65"/>
+<path d="M122.1 116.25L122.05 116.3" stroke="#ffc06c" stroke-width="0.16" opacity="0.65"/>
+<path d="M122.1 116.25L122.7 116.25" stroke="#ffc06c" stroke-width="0.16" opacity="0.65"/>
+<path d="M121.9 117.4L121.9 117.05" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M120.75 118.55L121.9 117.4" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M121.45 116.3L121.45 116.2" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M122.05 116.3L121.55 116.3" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M121.45 116.2L121.55 116.3" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M119.15 113.9L121.45 116.2" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M120.45 120.3L120.45 116.65" stroke="#5de2cc" stroke-width="0.16" opacity="0.65"/>
+<path d="M120.45 116.65L120.45 116.1" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M120.45 116.1L117.85 113.5" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<circle cx="118.36" cy="117.42" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="125.55" cy="117.6" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="124.55" cy="116.4" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="125.55" cy="115.75" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="121.45" cy="116.3" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="122.05" cy="116.3" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="119.95" cy="118.55" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="121.9" cy="117.05" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="120.45" cy="116.65" r=".185" fill="#122739" stroke="#5de2cc" stroke-width=".08"/>
+<circle cx="121.8" cy="115.3" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="124.6" cy="117.7" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="120.95" cy="117.55" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+</svg>
+<text x="42" y="772" font-size="21" fill="#17334b" font-weight="500">模组旁的 I²C 时钟线   /   合并换层点</text>
+<svg x="42" y="808" width="663" height="263" viewBox="121.75 124.02156862745097 13 5.1568627450980395" overflow="hidden"><rect x="99" y="99" width="50" height="50" fill="#122739"/>
+<path d="M121.55 125.4L124.85 125.4" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M129.7 126.65L129.7 128.45" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M128.65 125.6L129.7 126.65" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M129.7 128.45L133.15 131.9" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M127.4 125.4L127.4 128.8" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M127.4 128.8L132.45 133.85" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M125.4 123.4L127.4 125.4" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M127.75 128.55L128.95 129.75" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M127.85 128.1L127.75 128.2" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M126.45 123.85L127.85 125.25" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M127.85 125.25L127.85 128.1" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M127.75 128.2L127.75 128.55" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<circle cx="132.95" cy="128.95" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="132.65" cy="124.95" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="126.75" cy="125.43" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="126.75" cy="126.5" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="132.25" cy="127.3" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="131.45" cy="128.95" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="134.7" cy="128.95" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="132.25" cy="124.2" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="122.15" cy="129.1" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="123.15" cy="127.6" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="130.55" cy="126.6" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="128.65" cy="125.6" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="121.55" cy="125.4" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="124.85" cy="125.4" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="128.7" cy="126.35" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="128.85" cy="128.95" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="125.39" cy="124.13" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="125.95" cy="124.775" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+</svg>
+<text x="42" y="1106" font-size="21" fill="#17334b" font-weight="500">音频时钟与测距控制   /   去掉短折线</text>
+<text x="732" y="115" font-size="24" fill="#006958" font-weight="650">整理后     /     966 段走线     ·     233 个过孔</text>
+<svg x="732" y="140" width="663" height="263" viewBox="108.0 122.82322775263951 14 5.553544494720965" overflow="hidden"><rect x="99" y="99" width="50" height="50" fill="#122739"/>
+<rect x="120.835" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="119.565" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="118.295" y="125.65" width="0.8999999999999915" height="1.5" fill="#294458" rx=".06"/>
+<rect x="117.025" y="125.65" width="0.8999999999999915" height="1.5" fill="#294458" rx=".06"/>
+<rect x="115.755" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="114.485" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="113.215" y="125.65" width="0.8999999999999915" height="1.5" fill="#294458" rx=".06"/>
+<rect x="111.945" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="110.675" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="109.405" y="125.65" width="0.9000000000000057" height="1.5" fill="#294458" rx=".06"/>
+<rect x="108.135" y="125.65" width="0.8999999999999915" height="1.5" fill="#294458" rx=".06"/>
+<path d="M111.9 125.25L113.95 125.25" stroke="#bcabff" stroke-width="0.16" opacity="1"/>
+<path d="M113.95 125.25L121.5 117.7" stroke="#bcabff" stroke-width="0.16" opacity="1"/>
+<path d="M116.205 124.0L121.055 119.15" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M114.55 127.6L115.72 127.6" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M115.72 127.6L122.67 120.65" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M115.655 125.25L121.255 119.65" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M118.745 125.25L122.845 121.15" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M115.94 125.96L121.75 120.15" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M112.395 127.6L114.035 125.96" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M114.035 125.96L115.94 125.96" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M116.3 126.3L121.9 120.7" stroke="#70a8de" stroke-width="0.16" opacity="1"/>
+<path d="M110.5 131.0L115.2 126.3" stroke="#70a8de" stroke-width="0.16" opacity="1"/>
+<path d="M115.2 126.3L116.3 126.3" stroke="#70a8de" stroke-width="0.16" opacity="1"/>
+<circle cx="114.35" cy="124.0" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="112.5" cy="128.3" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="108.4" cy="127.8" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="119.96" cy="124.885" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="109.5" cy="128.4" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="121.0" cy="123.9" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="117.85" cy="128.35" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="120.5" cy="124.4" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="122.0" cy="123.15" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="111.9" cy="125.25" r=".185" fill="#122739" stroke="#bcabff" stroke-width=".08"/>
+<circle cx="116.205" cy="124.0" r=".185" fill="#122739" stroke="#5de2cc" stroke-width=".08"/>
+<circle cx="114.55" cy="127.6" r=".185" fill="#122739" stroke="#5de2cc" stroke-width=".08"/>
+<circle cx="115.655" cy="125.25" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="118.745" cy="125.25" r=".185" fill="#122739" stroke="#5de2cc" stroke-width=".08"/>
+<circle cx="112.395" cy="127.6" r=".185" fill="#122739" stroke="#5de2cc" stroke-width=".08"/>
+<circle cx="110.55" cy="123.85" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="121.55" cy="125.4" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="109.55" cy="125.25" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="108.1" cy="125.25" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="109.5" cy="127.6" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+</svg>
+<text x="732" y="438" font-size="21" fill="#17334b" font-weight="500">屏幕扇出   /   时钟和数据线分行引出</text>
+<svg x="732" y="474" width="663" height="263" viewBox="117.5 115.2632730015083 8 3.1734539969834086" overflow="hidden"><rect x="99" y="99" width="50" height="50" fill="#122739"/>
+<rect x="116.75" y="117.31" width="0.9000000000000057" height="0.8999999999999915" fill="#294458" rx=".06"/>
+<rect x="116.75" y="115.91" width="0.9000000000000057" height="0.9000000000000057" fill="#294458" rx=".06"/>
+<rect x="116.75" y="114.51" width="0.9000000000000057" height="0.8999999999999915" fill="#294458" rx=".06"/>
+<rect x="122.3" y="114.54" width="1.5" height="0.8999999999999915" fill="#294458" rx=".06"/>
+<rect x="122.3" y="115.81" width="1.5" height="0.8999999999999915" fill="#294458" rx=".06"/>
+<rect x="122.3" y="117.08" width="1.5" height="0.9000000000000057" fill="#294458" rx=".06"/>
+<rect x="122.3" y="118.35" width="1.5" height="0.9000000000000057" fill="#294458" rx=".06"/>
+<rect x="113.85" y="114.41" width="3.9000000000000057" height="3.9000000000000057" fill="#294458" rx=".06"/>
+<path d="M121.6 116.35L123.05 116.35" stroke="#ffc06c" stroke-width="0.16" opacity="0.65"/>
+<path d="M121.6 117.7L121.6 116.35" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M120.75 118.55L121.6 117.7" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M119.15 113.9L121.6 116.35" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M120.45 120.3L120.45 116.65" stroke="#5de2cc" stroke-width="0.16" opacity="0.65"/>
+<path d="M120.45 116.65L120.45 116.1" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M120.45 116.1L117.85 113.5" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<circle cx="118.36" cy="117.42" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="125.55" cy="117.6" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="124.55" cy="116.4" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="125.55" cy="115.75" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="121.6" cy="116.35" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="119.95" cy="118.55" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="120.45" cy="116.65" r=".185" fill="#122739" stroke="#5de2cc" stroke-width=".08"/>
+<circle cx="121.8" cy="115.3" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="124.6" cy="117.7" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="120.95" cy="117.55" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+</svg>
+<text x="732" y="772" font-size="21" fill="#17334b" font-weight="500">模组旁的 I²C 时钟线   /   合并换层点</text>
+<svg x="732" y="808" width="663" height="263" viewBox="121.75 124.02156862745097 13 5.1568627450980395" overflow="hidden"><rect x="99" y="99" width="50" height="50" fill="#122739"/>
+<path d="M121.55 125.4L124.85 125.4" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M129.8 128.75L133.4 132.35" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M129.8 126.75L129.8 128.75" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M128.65 125.6L129.8 126.75" stroke="#ffc06c" stroke-width="0.16" opacity="1"/>
+<path d="M125.4 123.4L127.4 125.4" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M127.4 128.9L132.45 133.95" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M127.4 125.4L127.4 128.9" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M126.45 123.8L127.85 125.2" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M127.85 125.2L127.85 128.65" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<path d="M127.85 128.65L129.05 129.85" stroke="#5de2cc" stroke-width="0.16" opacity="1"/>
+<circle cx="132.95" cy="128.95" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="132.65" cy="124.95" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="126.75" cy="125.43" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="126.75" cy="126.5" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="132.25" cy="127.3" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="131.45" cy="128.95" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="134.7" cy="128.95" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="132.25" cy="124.2" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="122.15" cy="129.1" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="123.15" cy="127.6" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="130.55" cy="126.6" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="128.65" cy="125.6" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="121.55" cy="125.4" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="124.85" cy="125.4" r=".185" fill="#122739" stroke="#ffc06c" stroke-width=".08"/>
+<circle cx="128.7" cy="126.35" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="128.85" cy="128.95" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="125.39" cy="124.13" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+<circle cx="125.95" cy="124.775" r=".185" fill="#122739" stroke="#526e82" stroke-width=".08"/>
+</svg>
+<text x="732" y="1106" font-size="21" fill="#17334b" font-weight="500">音频时钟与测距控制   /   去掉短折线</text>
+<text x="42" y="1170" font-size="20" fill="#50697b" font-weight="500">同一行比例一致，按屏幕面方向投影。圆圈为贯穿过孔，仅显示选定网络和局部焊盘，未显示铺铜。</text>
+</g></svg>
