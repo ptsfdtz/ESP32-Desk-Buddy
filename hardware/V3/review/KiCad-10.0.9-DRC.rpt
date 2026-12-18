@@ -1,0 +1,21 @@
+** Drc report for esp32-monitor-v2-free.kicad_pcb **
+** Created on 2026-12-18T15:57:49 **
+** Report includes: Errors, Warnings **
+
+** Found 1 DRC violations **
+[lib_footprint_mismatch]: 封装 'TSSOP-14_4.4x5mm_P0.65mm' 与库 'Package_SO' 中的副本不匹配
+    Local override; warning
+    @(120.3600 mm, 110.4200 mm): Footprint U3
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
